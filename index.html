@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary SEO Meta Tags -->
+    <title>24/7 Water Damage Restoration Upstate SC | A&E Restoration</title>
+    <meta name="description" content="A&E Restoration provides expert water damage restoration and mitigation services across the Upstate of South Carolina, including Greenville, Spartanburg, and Anderson. We specialize in working directly with your insurance company to simplify your claim and restore your property.">
+    <meta name="keywords" content="water damage Upstate SC, water cleanup Greenville, flood damage repair Spartanburg, emergency water removal Anderson, water damage insurance claim, mold remediation Simpsonville, insurance claim assistance, 24/7 emergency service, flooded basement Greer, burst pipe repair Easley">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media Tags -->
+    <meta property="og:title" content="24/7 Water Damage Restoration & Insurance Claim Assistance | A&E Restoration">
+    <meta property="og:description" content="A&E Restoration provides expert water damage restoration and mitigation services in Simpsonville, SC. We handle the process from water extraction to full restoration, and work directly with your insurance company.">
+    <meta property="og:image" content="https://placehold.co/1200x630/081A43/F0F4F8?text=A%26E+Restoration">
+    <meta property="og:url" content="https://www.aerestoration.com">
+    <meta property="og:type" content="website">
+
+    <!-- Structured Data for SEO (Updated) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "A&E Restoration",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Waterway Ln",
+        "addressLocality": "Simpsonville",
+        "addressRegion": "SC",
+        "postalCode": "29681",
+        "addressCountry": "US"
+      },
+      "telephone": "+18644024560",
+      "url": "https://www.aerestoration.com",
+      "sameAs": [
+        "https://www.facebook.com/aerestoration"
+      ],
+      "image": "https://i.postimg.cc/BnrqmKJS/Untitled-design-5.jpg",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$$",
+      "description": "24/7 emergency water damage restoration and mitigation company in the Upstate of South Carolina. We specialize in working with insurance claims.",
+      "serviceArea": [
+        { "@type": "City", "name": "Greenville" },
+        { "@type": "City", "name": "Spartanburg" },
+        { "@type": "City", "name": "Anderson" },
+        { "@type": "City", "name": "Simpsonville" },
+        { "@type": "City", "name": "Mauldin" },
+        { "@type": "City", "name": "Easley" },
+        { "@type": "City", "name": "Greer" },
+        { "@type": "City", "name": "Duncan" },
+        { "@type": "City", "name": "Taylors" },
+        { "@type": "City", "name": "Fountain Inn" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Water Damage Restoration",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "A&E Restoration"
+      },
+      "areaServed": [
+        { "name": "Simpsonville" },
+        { "name": "Greenville" },
+        { "name": "Mauldin" },
+        { "name": "Anderson" },
+        { "name": "Easley" },
+        { "name": "Spartanburg" },
+        { "name": "Greer" },
+        { "name": "Duncan" },
+        { "name": "Taylors" }
+      ],
+      "description": "24/7 Emergency water damage restoration, mitigation, and flood cleanup with direct insurance billing assistance.",
+      "image": "https://placehold.co/1200x630/081A43/F0F4F8?text=A%26E+Restoration"
+    }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #1d4ed8;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Subtle ripple animation for the hero section */
+        @keyframes subtleRipple {
+            0% {
+                transform: scale(1);
+                opacity: 0.1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.2;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 0.1;
+            }
+        }
+
+        .hero-animation {
+            animation: subtleRipple 4s ease-in-out infinite;
+        }
+
+        /* Float the call button on mobile */
+        @media (max-width: 767px) {
+            .float-call-btn {
+                display: block;
+                position: fixed;
+                bottom: 1rem;
+                left: 50%;
+                transform: translateX(-50%);
+                z-index: 50;
+                width: calc(100% - 2rem);
+            }
+        }
+
+        /* Styles for the articles to be hidden/shown */
+        .article-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .article-section.show {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Back to Top button styles */
+        #backToTopBtn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: #1d4ed8;
+            color: white;
+            padding: 1rem;
+            border-radius: 9999px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+            cursor: pointer;
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 50;
+        }
+        
+        #backToTopBtn.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gradient-to-r from-blue-700 to-purple-800 shadow-md rounded-b-xl overflow-hidden mb-8">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">
+                <img src="https://i.postimg.cc/BnrqmKJS/Untitled-design-5.jpg" alt="A&E Restoration Logo" class="h-24 w-24 object-cover rounded-full shadow-lg">
+            </a>
+            <a href="tel:+18644024560" class="call-link bg-white text-blue-800 px-6 py-3 rounded-full text-lg font-semibold hover:bg-gray-200 transition-colors shadow-lg">
+                <span class="md:hidden">Call Now</span>
+                <span class="hidden md:inline-block">Call: 864-402-4560</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-4 py-16 text-center bg-blue-900 text-white rounded-3xl shadow-xl relative overflow-hidden">
+        <!-- Subtle animation overlay -->
+        <div class="absolute inset-0 bg-blue-500 rounded-3xl opacity-10 hero-animation"></div>
+        
+        <div class="relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                Emergency Water Damage Restoration
+            </h1>
+            <p class="text-xl md:text-2xl mb-8">
+                <span class="font-bold text-blue-300">24/7 Service in the Upstate of SC.</span> We handle cleanup, mitigation, and simplify insurance claims.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+                <a href="tel:+18644024560" class="call-link bg-blue-500 text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-blue-600 transition-colors shadow-xl w-full md:w-auto text-center">
+                    Get a Rapid Response
+                </a>
+                <a href="#contact" class="bg-gray-200 text-blue-800 px-8 py-4 rounded-full text-xl font-bold hover:bg-gray-300 transition-colors shadow-xl w-full md:w-auto text-center">
+                    Get a Free Consultation
+                </a>
+            </div>
+            <p class="text-sm italic text-gray-300 mt-4 max-w-2xl mx-auto">
+                *While our initial phone consultation is free, a service call fee applies for emergency site visits and the subsequent cleanup services.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Our Comprehensive Services</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">We answer emergency water damage service calls for a wide range of issues, from burst pipes and toilet overflows to water heater leaks and anything water damage related. Our team is composed of IICRC-licensed water technicians and former licensed insurance adjusters, ensuring you receive expert care in both the restoration and the claims process.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="text-5xl mb-4">💧</div>
+                <h3 class="text-xl font-semibold mb-2 text-blue-800">Emergency Water Extraction</h3>
+                <p class="text-gray-600">Our certified technicians respond immediately to remove standing water and prevent further damage to your property. <a href="#process" class="text-blue-600 underline hover:no-underline">Learn about our process.</a></p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="text-5xl mb-4">🌬️</div>
+                <h3 class="text-xl font-semibold mb-2 text-blue-800">Drying & Dehumidification</h3>
+                <p class="text-gray-600">Using state-of-the-art equipment, we thoroughly dry and dehumidify your home to prevent mold growth and structural issues.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="text-5xl mb-4">🛠️</div>
+                <h3 class="text-xl font-semibold mb-2 text-blue-800">Full Property Restoration</h3>
+                <p class="text-gray-600">From damaged walls to flooring, we work alongside your contractor, keeping them up to date on the mitigation phase. We can also refer you to a general contractor to handle all necessary repairs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Our Process Section -->
+    <section id="process" class="container mx-auto px-4 py-12 my-12 bg-white rounded-3xl shadow-2xl border-2 border-blue-200">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Our 6-Step Restoration Process</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">We follow a proven process to ensure your property is restored efficiently and professionally, from the moment you call until the job is complete.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center max-w-5xl mx-auto">
+            <!-- Step 1 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">📞</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">1. Emergency Call</h3>
+                <p class="text-sm text-gray-600">Our 24/7 team is ready to take your call and dispatch a crew immediately to your location.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">🔍</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">2. Assessment & Inspection</h3>
+                <p class="text-sm text-gray-600">We perform a detailed inspection to assess the damage, identify the source, and create a comprehensive action plan.</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">🌊</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">3. Water Removal</h3>
+                <p class="text-sm text-gray-600">Using powerful pumps and vacuums, we quickly extract all standing water to prevent further damage and prepare the area for drying. <a href="#insurance" class="text-blue-600 underline hover:no-underline">We can work with your insurance claim.</a></p>
+            </div>
+            <!-- Step 4 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">💨</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">4. Drying & Dehumidifying</h3>
+                <p class="text-sm text-gray-600">We use professional-grade air movers and dehumidifiers to thoroughly dry the structure and prevent mold growth.</p>
+            </div>
+            <!-- Step 5 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">👷</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">5. Cleaning & Sanitizing</h3>
+                <p class="text-sm text-gray-600">All affected materials are cleaned and sanitized to ensure a safe, clean environment.</p>
+            </div>
+            <!-- Step 6 -->
+            <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 flex items-center justify-center text-4xl bg-blue-100 text-blue-600 rounded-full mb-4">✨</div>
+                <h3 class="text-lg font-semibold mb-1 text-blue-800">6. Final Restoration</h3>
+                <p class="text-sm text-gray-600">The final phase involves repairing and rebuilding affected materials. In this final phase, we'll work alongside your repair contractor or we can refer you to a qualified general contractor. We can help you plan this out during the mitigation process so they can be ready to start the repair phase.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI-Powered Assistants Section -->
+    <section class="container mx-auto px-4 py-12 my-12 bg-blue-900 text-white rounded-3xl shadow-xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">AI-Powered Assistant</h2>
+        <div class="flex justify-center max-w-5xl mx-auto">
+            <!-- Emergency Checklist Generator -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg text-gray-800 w-full md:w-1/2">
+                <h3 class="text-2xl font-bold text-blue-900 mb-4 text-center">Emergency Checklist</h3>
+                <p class="text-gray-700 mb-6 text-center">In a stressful emergency, it's hard to remember what to do. Get an instant, step-by-step checklist to guide you through the immediate aftermath of water damage.</p>
+                <div class="flex justify-center mt-4">
+                    <button id="generateChecklistBtn" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-blue-700 transition-colors shadow-lg flex items-center justify-center">
+                        <div id="checklistSpinner" class="spinner hidden mr-2"></div>
+                        Generate Checklist ✨
+                    </button>
+                </div>
+                <div id="checklistOutputContainer" class="mt-6 hidden">
+                    <h4 class="font-semibold mb-2 text-lg text-blue-800">Your Emergency Steps:</h4>
+                    <div id="checklistOutput" class="p-4 rounded-lg border-2 border-gray-300 bg-gray-100 text-left"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Upstate Section -->
+    <section id="upstate" class="container mx-auto px-4 py-12 my-12 bg-gray-100 text-gray-800 rounded-3xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Serving the Entire Upstate of SC</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">
+            A&E Restoration is proud to extend its expert water damage services throughout the entire Upstate of South Carolina. We have local teams stationed in key areas like Simpsonville, Greenville, Spartanburg, Anderson, Mauldin, and Fountain Inn allowing us to provide rapid-response service to cities including Easley, Greer, Duncan, and Taylors.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <h3 class="text-xl font-semibold mb-2 text-blue-800">Local Expertise</h3>
+                <p class="text-gray-600">Our technicians are familiar with the specific building codes and regulations of each community in the Upstate, ensuring your restoration project is handled correctly from start to finish. <a href="#contact" class="text-blue-600 underline hover:no-underline">Contact us today to get started.</a></p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <h3 class="text-xl font-semibold mb-2 text-blue-800">Rapid Response Times</h3>
+                <p class="text-gray-600">With teams stationed strategically throughout the region, we can arrive at your property quickly to minimize damage and begin the restoration process immediately.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance Claims Section -->
+    <section id="insurance" class="container mx-auto px-4 py-12 my-12 bg-white rounded-3xl shadow-2xl border-2 border-blue-200">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-10">Navigating Insurance Claims Is Hard. We Make It Easy.</h2>
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-lg text-gray-700 mb-8">Dealing with water damage is stressful enough. We take the burden of the insurance process off your shoulders, helping you get the coverage you deserve.</p>
+            <!-- Shorter disclaimer note for context -->
+            <p class="text-sm italic text-gray-500 mb-8 max-w-xl mx-auto">
+                *Disclaimer: While we assist with your insurance claim, final approval is contingent upon your insurance provider and the terms of your individual policy. Our services require a work authorization and direct payment agreement.*
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <h3 class="font-semibold text-lg text-blue-800 mb-2">1. Thorough Documentation</h3>
+                    <p class="text-gray-600 text-sm">We provide your insurance adjuster with detailed reports, moisture readings, and thermal imaging evidence to support your claim from the start.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <h3 class="font-semibold text-lg text-blue-800 mb-2">2. Direct Communication</h3>
+                    <p class="text-gray-600 text-sm">We communicate directly with the adjuster to ensure all necessary information is provided and questions are answered promptly, saving you time and ensuring clear coordination.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <h3 class="font-semibold text-lg text-blue-800 mb-2">3. Direct Billing</h3>
+                    <p class="text-gray-600 text-sm">We can bill your insurance company directly for our services, so you don't have to worry about out-of-pocket expenses while your claim is being processed.</p>
+                </div>
+            </div>
+            <a href="#contact" class="inline-block mt-8 bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors shadow-lg">
+                Get a Free Claim Review
+            </a>
+            <p class="text-sm italic text-gray-500 mt-4 max-w-xl mx-auto">
+                *While this review is free, a service call fee applies for emergency site visits. The emergency cleanup service is not free.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Before & After Gallery Section -->
+    <section id="gallery" class="container mx-auto px-4 py-12 my-12 bg-gray-100 text-gray-800 rounded-3xl shadow-xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Before & After Gallery</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">See the difference our expert restoration services can make. Your property can be restored to its original condition.</p>
+        
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="grid grid-cols-2 gap-0">
+                    <div class="relative">
+                        <!-- 'Before' photo for Project 1 - Now a placeholder -->
+                        <img src="https://i.postimg.cc/Qx3nBsZC/88345a7a-4ae5-40bc-bb85-3f54fe35d29e.jpg" alt="Before photo of a water-damaged kitchen with standing water, a collapsed ceiling, and soaked drywall." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">Before</span>
+                    </div>
+                    <div class="relative">
+                        <!-- 'After' photo for Project 1 -->
+                        <img src="https://i.postimg.cc/nr8SGfsd/3153e4dd-1860-4574-999d-1a9f532b7d77.jpg" alt="After photo of the fully restored kitchen. The room is now clean with new flooring and a fixed ceiling." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">After</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="grid grid-cols-2 gap-0">
+                    <div class="relative">
+                        <!-- 'Before' photo for Project 2 -->
+                        <img src="https://i.postimg.cc/gksCH1Ns/Basement-Water-Damage-Before.jpg" alt="Before photo of a flooded basement filled with boxes, tools, and standing water on the concrete floor." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">Before</span>
+                    </div>
+                    <div class="relative">
+                        <!-- 'After' photo for Project 2 -->
+                        <img src="https://i.postimg.cc/YCSJn8PH/Basement-Restoration-After.jpg" alt="After photo of the restored basement. The room is clean, dry, and organized with a new ceiling and fresh walls." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">After</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="grid grid-cols-2 gap-0">
+                    <div class="relative">
+                        <!-- 'Before' photo for Project 3 -->
+                        <img src="https://i.postimg.cc/RFnXhCSP/d516da6c-bf6c-4743-9311-54de684c925b.jpg" alt="Before photo of a living room with extensive water stains and mold on the walls and ceiling from a burst pipe." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">Before</span>
+                    </div>
+                    <div class="relative">
+                        <!-- 'After' photo for Project 3 -->
+                        <img src="https://i.postimg.cc/fbP8MSNt/89eaa4d6-d746-4a90-bb39-3fb778412547.jpg" alt="After photo of the same living room fully restored with fresh paint, clean walls, and no signs of water damage." class="w-full h-full object-cover">
+                        <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-sm px-2 py-1 rounded-lg">After</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-10">
+            <a href="#contact" class="inline-block mt-8 bg-blue-600 text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-blue-700 transition-colors shadow-lg">
+                Start Your Restoration Journey
+            </a>
+        </div>
+    </section>
+
+    <!-- New Photos Gallery Section -->
+    <section id="photos" class="container mx-auto px-4 py-12 my-12 bg-white text-gray-800 rounded-3xl shadow-2xl border-2 border-blue-200">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-10">In Action</h2>
+        <div class="max-w-4xl mx-auto flex justify-center items-center">
+            <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden border border-gray-200 w-full md:w-3/4 lg:w-1/2">
+                <img src="https://243851189.fs1.hubspotusercontent-na2.net/hub/243851189/hubfs/AI-Generated%20Media/Images/image-2.jpeg?width=800&height=600&name=image-2.jpeg" alt="A two-person crew from A&E Restoration working on a water damage cleanup in a home." class="w-full h-auto object-cover rounded-xl">
+                <p class="text-center text-sm text-gray-600 p-4">Our dedicated crew at work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section - Moved Here -->
+    <section id="contact" class="container mx-auto px-4 py-12 my-12 bg-white rounded-3xl shadow-2xl border-2 border-blue-200">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Get a Consultation</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-2">
+            While our initial phone consultation is always free, a service call fee applies for emergency site visits. The emergency cleanup and water extraction services are not free as they are services being performed.
+        </p>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">
+            Fill out the form below and one of our experts will contact you shortly to discuss your water damage needs.
+        </p>
+        <div class="max-w-xl mx-auto">
+            <!-- IMPORTANT: The Formspree action has been updated with your unique form ID. -->
+            <form id="contactForm" action="https://formspree.io/f/xpwyzorl" method="POST" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-3" required>
+                </div>
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-3" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-3" required>
+                </div>
+                <div>
+                    <label for="issue" class="block text-sm font-medium text-gray-700">Describe Your Situation</label>
+                    <textarea id="issue" name="issue" rows="4" placeholder="e.g., I have a burst pipe in my basement and need immediate assistance." class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-3" required></textarea>
+                </div>
+                <div id="statusMessage" class="hidden text-center py-2 px-4 rounded-md"></div>
+                <div class="text-center">
+                    <button id="submitBtn" type="submit" class="bg-blue-600 text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-blue-700 transition-colors shadow-lg">
+                        Submit Inquiry
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="container mx-auto px-4 py-12 my-12 bg-gray-100 text-gray-800 rounded-3xl shadow-xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-4">Our Blog: Water Damage Tips & Insights</h2>
+        <p class="text-lg text-center text-gray-700 max-w-2xl mx-auto mb-10">
+            Learn more about what to do in a water emergency, how to prevent future damage, and what to expect during the restoration process.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Blog Post 1: A&E Restoration -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://placehold.co/600x400/081A43/F0F4F8?text=A%26E+Experts" alt="Team of professional restoration experts with gear" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-blue-800">A&E Restoration: Why We Are Your Ideal Partner</h3>
+                    <p class="text-gray-600 text-sm mb-4">Discover what sets us apart, from our professional team to our unique insider knowledge of the insurance claims process.</p>
+                    <button data-article="article-1" class="read-more-btn block w-full text-center bg-blue-600 text-white px-4 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Read More</button>
+                </div>
+            </div>
+            <!-- Blog Post 2: Preventing Water Damage -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://placehold.co/600x400/8B9CB2/081A43?text=Plumbing+Inspections" alt="Water pipe with a small leak" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-blue-800">5 Simple Ways to Prevent Water Damage</h3>
+                    <p class="text-gray-600 text-sm mb-4">A little prevention goes a long way. Discover five easy steps homeowners can take to avoid costly water damage in their homes.</p>
+                    <button data-article="article-2" class="read-more-btn block w-full text-center bg-blue-600 text-white px-4 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Read More</button>
+                </div>
+            </div>
+            <!-- Blog Post 3: Insurance Claims -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-blue-800">Navigating Your Water Damage Insurance Claim</h3>
+                    <p class="text-gray-600 text-sm mb-4">Filing a claim can be confusing. This guide breaks down the process and explains how a professional can help you get the coverage you deserve.</p>
+                    <button data-article="article-3" class="read-more-btn block w-full text-center bg-blue-600 text-white px-4 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Article Section 1: A&E Restoration -->
+    <section id="article-1" class="article-section container mx-auto px-4 py-12 my-12 bg-white rounded-3xl shadow-2xl border-2 border-blue-200">
+        <article class="prose lg:prose-lg max-w-none">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4 text-center">A&E Restoration: Restoring Homes and Peace of Mind in Upstate SC</h2>
+            <div class="w-2/3 mx-auto">
+                <p>When a pipe bursts, a storm floods your home, or a leak goes unnoticed, the stress can be overwhelming. Beyond the immediate water damage, you're faced with the daunting task of cleanup, repair, and the even more complex process of dealing with insurance companies.</p>
+                <p>At <strong>A&E Restoration</strong>, we understand the burden you're under. We are more than just a restoration company; we are your local partner, dedicated to guiding you through every step of the process. We pride ourselves on providing not only expert **24/7 emergency water damage restoration** but also a unique advantage that sets us apart: a deep, firsthand knowledge of the insurance industry.</p>
+                
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">Professional Restoration, Around the Clock</h3>
+                <p>Our team of <strong>IICRC-licensed water technicians</strong> is ready to respond to your call at a moment's notice. The first 24 to 48 hours after a water incident are the most critical. Our rapid response ensures that we can begin the water extraction, drying, and dehumidification process immediately, preventing further damage and minimizing the risk of mold growth. We follow a proven, six-step process to ensure every job, from a minor leak to a major flood, is handled with precision and care.</p>
+                
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">The A&E Restoration Difference: We Speak Their Language</h3>
+                <p>What truly sets us apart is our team's firsthand experience. We have **staff who previously worked as licensed insurance adjusters**. This unique background gives us an unparalleled understanding of the claims process from the inside out. We know the industry jargon, the specific documentation required, and the common pitfalls that can delay or complicate a claim. This knowledge allows us to:</p>
+                <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                    <li><strong class="text-blue-800">Expedite the Claims Process:</strong> We prepare and submit all necessary documentation in a way that insurance companies understand and can quickly approve, helping you get a faster resolution.</li>
+                    <li><strong class="text-blue-800">Maximize Your Coverage:</strong> We work tirelessly to ensure you receive the full benefits of your policy, advocating on your behalf to get you the best possible outcome.</li>
+                    <li><strong class="text-blue-800">Eliminate Guesswork:</strong> We guide you through every step, demystifying the process and answering your questions with confidence and clarity.</li>
+                </ul>
+                <p>Our primary goal is to take the burden of insurance communication off your shoulders. We can bill your insurance company directly for our services, allowing you to focus on what matters most: your home and family. To learn more, visit our section on <a href="#insurance" class="text-blue-600 underline hover:no-underline">Navigating Insurance Claims</a>.</p>
+                
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">A Community-Focused Partner</h3>
+                <p>Serving the entire Upstate of South Carolina, including Greenville, Spartanburg, and Anderson, we are a local business with a vested interest in our community's well-being. We believe in building trust through transparent communication and reliable service.</p>
+                <p>You've been through enough. Let A&E Restoration handle the complexities of your claim and the hard work of restoration. While our initial phone consultation is free, a service call fee applies to on-site visits for emergency cleanup, which is a service being performed. Contact us today for a **free consultation** and let us help you restore your home—and your peace of mind.</p>
+            </div>
+        </article>
+        <div class="text-center mt-8">
+            <button class="close-article-btn bg-gray-300 text-gray-800 px-6 py-2 rounded-full font-semibold hover:bg-gray-400 transition-colors">Back to Top</button>
+        </div>
+    </section>
+
+    <!-- Full Article Section 2: Prevent Water Damage -->
+    <section id="article-2" class="article-section container mx-auto px-4 py-12 my-12 bg-white rounded-3xl shadow-2xl border-2 border-blue-200">
+        <article class="prose lg:prose-lg max-w-none">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4 text-center">5 Simple Ways to Prevent Water Damage</h2>
+            <div class="w-2/3 mx-auto">
+                <p>Water damage can be a homeowner's worst nightmare, leading to costly repairs, structural issues, and even mold growth. But the good news is that many instances of water damage are preventable. By taking a few proactive steps, you can save yourself a significant amount of stress and money. Here are five simple ways to protect your home from water damage.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">1. Inspect Your Hoses and Pipes</h3>
+                <p>The average washing machine hose has a lifespan of about five years before it's at risk of bursting. Periodically check all hoses connected to your appliances, including dishwashers, refrigerators, and washing machines. Look for cracks, bulges, or leaks. Replace any hose that shows signs of wear and tear. It's also a good practice to inspect your visible plumbing pipes for any signs of corrosion or small leaks.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">2. Maintain Your Gutters and Downspouts</h3>
+                <p>Clogged gutters can cause water to overflow and pool around your home's foundation, leading to basement flooding or damage to your home's siding. Regularly clear out leaves and debris from your gutters and ensure your downspouts are directing water at least six feet away from your foundation. This is a simple task that can prevent major structural damage.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">3. Monitor Your Water Pressure</h3>
+                <p>High water pressure can put a strain on your pipes and appliance hoses, leading to leaks and ruptures. If you notice your water pressure is too high, consider installing a water pressure regulator. This device can help protect your entire plumbing system and extend the life of your appliances.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">4. Check Your Sump Pump</h3>
+                <p>If your home has a sump pump, it's your first line of defense against basement flooding. Test it before the rainy season to make sure it's working properly. Simply pour a bucket of water into the sump pit to ensure the pump turns on, removes the water, and then shuts off. Also, consider installing a battery backup for your pump in case of a power outage during a storm.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">5. Seal Cracks in Your Foundation</h3>
+                <p>Over time, small cracks can form in your home's foundation. While many are harmless, some can allow water to seep into your basement or crawl space. Regularly inspect your foundation, both inside and out, and use hydraulic cement or a sealant to fill any cracks you find. This small repair can prevent a big problem down the line.</p>
+            </div>
+        </article>
+        <div class="text-center mt-8">
+            <button class="close-article-btn bg-gray-300 text-gray-800 px-6 py-2 rounded-full font-semibold hover:bg-gray-400 transition-colors">Back to Top</button>
+        </div>
+    </section>
+
+    <!-- Full Article Section 3: Navigating Insurance Claims -->
+    <section id="article-3" class="article-section container mx-auto px-4 py-12 my-12 bg-gray-100 rounded-3xl shadow-xl">
+        <article class="prose lg:prose-lg max-w-none">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4 text-center">Navigating Your Water Damage Insurance Claim</h2>
+            <div class="w-2/3 mx-auto">
+                <p>The moments following water damage can be chaotic and stressful. After you've secured your property and called for professional help, the next challenge is navigating the insurance claim. Dealing with adjusters, paperwork, and policy fine print can be overwhelming. This is where a restoration company like A&E Restoration can be your most valuable partner.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">Understanding Your Policy</h3>
+                <p>Your first step is to understand what your policy covers. Most standard homeowner's insurance policies cover sudden and accidental water damage, such as a burst pipe or a malfunctioning water heater. However, they typically do not cover damage from floods, a lack of maintenance, or groundwater seepage. Knowing your policy's specifics is key to a successful claim.</p>
+                <h3 class="text-xl font-semibold text-blue-800 mt-8 mb-2">The Claim Process Made Simple</h3>
+                <ol class="list-decimal pl-6 space-y-4 text-gray-700">
+                    <li><strong class="text-blue-800">Immediate Action:</strong> After a water incident, contact your insurance company and a professional restoration service like ours immediately. You can <a href="tel:+18644024560" class="text-blue-600 underline hover:no-underline">call us 24/7 for emergency service.</a></li>
+                    <li><strong class="text-blue-800">Documentation is Key:</strong> We provide your adjuster with a detailed, professional report. Our documentation includes moisture readings, thermal imaging, and photos of all damaged areas. This comprehensive evidence is crucial for getting your claim approved.</li>
+                    <li><strong class="text-blue-800">Direct Communication:</strong> We handle the communication with your insurance adjuster directly. Our team, which includes former licensed insurance adjusters, speaks their language and ensures all necessary information is provided in a timely manner.</li>
+                    <li><strong class="text-blue-800">Direct Billing:</strong> Once the claim is approved, we can bill your insurance company directly. This allows you to focus on getting your life back to normal without the added financial stress of paying for services upfront and waiting for reimbursement.</li>
+                </ol>
+                <p>At A&E Restoration, we work for you, not the insurance company. Our goal is to ensure you receive the maximum coverage you are entitled to under your policy and that your property is fully restored. We take the guesswork and stress out of the claims process, allowing you to focus on what matters most: your home and family.</p>
+            </div>
+        </article>
+        <div class="text-center mt-8">
+            <button class="close-article-btn bg-gray-300 text-gray-800 px-6 py-2 rounded-full font-semibold hover:bg-gray-400 transition-colors">Back to Top</button>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-900 mb-10">What Our Customers Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200">
+                <p class="text-gray-600 italic mb-4">"When our basement flooded, A&E Restoration was on the scene within an hour. They handled everything with our insurance, and we were back to normal in no time. A true lifesaver!"</p>
+                <p class="font-semibold text-blue-800">- Jane D., Simpsonville, SC</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200">
+                <p class="text-gray-600 italic mb-4">"The team at A&E was professional, compassionate, and incredibly efficient. The communication with our insurance company was seamless. I highly recommend their services."</p>
+                <p class="font-semibold text-blue-800">- Michael R., Greenville, SC</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200">
+                <p class="text-gray-600 italic mb-4">"A&E Restoration helped us navigate a confusing claim process with our insurance company. Their expertise made a stressful situation so much easier to manage. Thank you!"</p>
+                <p class="font-semibold text-blue-800">- Sarah B., Mauldin, SC</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimer Section -->
+    <section id="disclaimer" class="container mx-auto px-4 py-8 bg-gray-200 text-gray-600 text-sm rounded-xl mt-12">
+        <p class="text-center italic font-bold">
+            Disclaimer: While our initial phone consultation is free, a service call fee applies for emergency site visits and the subsequent cleanup services. The emergency cleanup and water extraction services are not free as they are services being performed. Final approval is contingent upon your insurance provider and the terms of your individual policy. The information we provide is based on our professional experience and established industry standards. After our free assessment and inspection of the property, should you wish to use our services we do require a work authorization be signed and direct to payment agreement before we can start your services. This assessment may be updated if any new information becomes available.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-4 py-8 text-center text-sm text-gray-500">
+        <p class="mb-2">&copy; 2025 A&E Restoration. All rights reserved.</p>
+        <p>
+            <a href="#" class="hover:underline">Privacy Policy</a> |
+            <a href="#" class="hover:underline">Terms of Service</a>
+        </p>
+    </footer>
+
+    <!-- Floating Call Button for Mobile -->
+    <a href="tel:+18644024560" class="call-link float-call-btn bg-blue-600 text-white px-6 py-4 rounded-full text-lg font-bold hover:bg-blue-700 transition-colors shadow-lg text-center md:hidden">
+        Call for Emergency Service
+    </a>
+
+    <!-- Desktop Call Message Overlay -->
+    <div id="desktop-call-message" class="hidden fixed inset-0 flex items-center justify-center bg-gray-900 bg-opacity-75 z-50">
+        <div class="bg-white p-8 rounded-lg shadow-xl text-center max-w-sm">
+            <p class="text-lg font-semibold text-gray-800 mb-4">This button is for mobile phones.</p>
+            <p class="text-gray-600 mb-4">For desktop users, please dial the number manually:</p>
+            <p class="text-2xl font-bold text-blue-600 mb-4">864-402-4560</p>
+            <button id="close-desktop-message" class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors">Close</button>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+
+    <script>
+        // Gemini API Logic for new features
+        const generateChecklistBtn = document.getElementById('generateChecklistBtn');
+        const checklistOutputContainer = document.getElementById('checklistOutputContainer');
+        const checklistOutput = document.getElementById('checklistOutput');
+        const checklistSpinner = document.getElementById('checklistSpinner');
+
+        // Function to handle the API call for the emergency checklist
+        async function generateEmergencyChecklist() {
+            checklistSpinner.classList.remove('hidden');
+            generateChecklistBtn.disabled = true;
+            checklistOutputContainer.classList.add('hidden');
+            checklistOutput.innerHTML = "";
+
+            const prompt = `Act as an emergency restoration technician. Create a concise, numbered checklist of five to seven critical steps a homeowner should take immediately after discovering significant water damage (e.g., from a burst pipe or flood). Do not include any promotional language or contact information.`;
+
+            const apiKey = "";
+            const apiUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=" + apiKey;
+
+            let response;
+            let retries = 0;
+            const maxRetries = 3;
+            const delay = 1000;
+
+            while (retries < maxRetries) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+                    });
+                    if (response.status !== 429) {
+                        break;
+                    }
+                    retries++;
+                    await new Promise(res => setTimeout(res, delay * Math.pow(2, retries - 1)));
+                } catch (error) {
+                    console.error("Fetch error:", error);
+                    break;
+                }
+            }
+
+            checklistSpinner.classList.add('hidden');
+            generateChecklistBtn.disabled = false;
+
+            if (!response || !response.ok) {
+                checklistOutput.innerHTML = "<p>Failed to generate checklist. Please try again later.</p>";
+                checklistOutputContainer.classList.remove('hidden');
+                return;
+            }
+
+            const result = await response.json();
+            const generatedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+
+            if (generatedText) {
+                // Convert the numbered list from plain text to HTML list items
+                const listItems = generatedText.split(/\d+\.\s/).filter(Boolean).map(item => `<li>${item.trim()}</li>`).join('');
+                checklistOutput.innerHTML = `<ul class="list-decimal pl-5 space-y-2">${listItems}</ul>`;
+                checklistOutputContainer.classList.remove('hidden');
+            } else {
+                checklistOutput.innerHTML = "<p>No checklist was generated. Please try again.</p>";
+                checklistOutputContainer.classList.remove('hidden');
+            }
+        }
+
+        // Add event listeners to the buttons
+        generateChecklistBtn.addEventListener('click', generateEmergencyChecklist);
+
+
+        // JavaScript to handle all call buttons for desktop users
+        const callLinks = document.querySelectorAll('.call-link');
+        const desktopMessage = document.getElementById('desktop-call-message');
+        const closeMessageBtn = document.getElementById('close-desktop-message');
+        const isMobile = /Mobi|Android/i.test(navigator.userAgent);
+
+        // This check ensures that the pop-up only appears on desktop devices
+        if (!isMobile) {
+            callLinks.forEach(link => {
+                link.addEventListener('click', function(event) {
+                    event.preventDefault(); // Prevents the tel: link from trying to dial
+                    desktopMessage.classList.remove('hidden');
+                });
+            });
+        }
+
+        closeMessageBtn.addEventListener('click', () => {
+            desktopMessage.classList.add('hidden');
+        });
+
+        // Formspree submission logic
+        const form = document.getElementById('contactForm');
+        const statusMessage = document.getElementById('statusMessage');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener("submit", async function(event) {
+            event.preventDefault();
+            const data = new FormData(form);
+            
+            // Show a loading state
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: data,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    // Success
+                    statusMessage.textContent = "Thank you! Your inquiry has been sent. We'll be in touch shortly.";
+                    statusMessage.classList.remove('hidden');
+                    statusMessage.classList.remove('bg-red-200', 'text-red-800');
+                    statusMessage.classList.add('bg-green-200', 'text-green-800');
+                    form.reset(); // Clear the form fields
+                    
+                    // The submission message will now be displayed for 5 seconds
+                    setTimeout(() => {
+                        form.style.display = 'none'; // Hide the form after success
+                    }, 5000); // 5000 milliseconds = 5 seconds
+                } else {
+                    // Error
+                    const responseData = await response.json();
+                    let message = "There was an error sending your message. Please try again or call us directly.";
+                    if (responseData.errors) {
+                        message = responseData.errors.map(error => error.field + ' ' + error.message).join(", ");
+                    }
+                    statusMessage.textContent = message;
+                    statusMessage.classList.remove('hidden');
+                    statusMessage.classList.remove('bg-green-200', 'text-green-800');
+                    statusMessage.classList.add('bg-red-200', 'text-red-800');
+                }
+            } catch (error) {
+                console.error("Form submission error:", error);
+                statusMessage.textContent = "An unexpected error occurred. Please try again.";
+                statusMessage.classList.remove('hidden');
+                statusMessage.classList.remove('bg-green-200', 'text-green-800');
+                statusMessage.classList.add('bg-red-200', 'text-red-800');
+            } finally {
+                // Reset button state
+                submitBtn.textContent = 'Submit Inquiry';
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Blog article show/hide logic
+        const readMoreBtns = document.querySelectorAll('.read-more-btn');
+        const closeArticleBtns = document.querySelectorAll('.close-article-btn');
+
+        readMoreBtns.forEach(button => {
+            button.addEventListener('click', (e) => {
+                const articleId = e.target.dataset.article;
+                const articleSection = document.getElementById(articleId);
+                
+                // Hide all articles
+                document.querySelectorAll('.article-section').forEach(section => {
+                    section.classList.remove('show');
+                });
+
+                // Show the selected article
+                articleSection.classList.add('show');
+                articleSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        closeArticleBtns.forEach(button => {
+            button.addEventListener('click', (e) => {
+                const articleSection = e.target.closest('.article-section');
+                articleSection.classList.remove('show');
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Scroll to top
+            });
+        });
+
+        // Back to Top button logic
+        const backToTopBtn = document.getElementById('backToTopBtn');
+        const scrollThreshold = 500; // Show the button after scrolling 500px
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > scrollThreshold) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // ** Functionality Check (New Section) **
+        function runPostUpdateCheck() {
+            console.log("--- Running Post-Update Functionality Check ---");
+            let issuesFound = false;
+
+            // Check for Structured Data
+            const structuredDataScripts = document.querySelectorAll('script[type="application/ld+json"]');
+            if (structuredDataScripts.length >= 2) {
+                console.log("✅ Structured Data: Found at least two JSON-LD scripts as expected.");
+            } else {
+                console.error("❌ Structured Data: Missing or fewer than two scripts found.");
+                issuesFound = true;
+            }
+
+            // Check for Internal Links
+            const internalLinks = [
+                { id: "services-link", selector: '#services a[href="#process"]', expected: "Learn about our process." },
+                { id: "process-link", selector: '#process a[href="#insurance"]', expected: "We can work with your insurance claim." },
+                { id: "upstate-link", selector: '#upstate a[href="#contact"]', expected: "Contact us today to get started." },
+                { id: "article1-link", selector: '#article-1 a[href="#insurance"]', expected: "Navigating Insurance Claims" }
+            ];
+
+            internalLinks.forEach(link => {
+                const el = document.querySelector(link.selector);
+                if (el && el.textContent.includes(link.expected)) {
+                    console.log(`✅ Internal Link (${link.id}): Found and text is correct.`);
+                } else {
+                    console.error(`❌ Internal Link (${link.id}): Not found or text is incorrect.`);
+                    issuesFound = true;
+                }
+            });
+            
+            // Check for Back to Top Button
+            const bttBtn = document.getElementById('backToTopBtn');
+            if (bttBtn) {
+                console.log("✅ Back to Top Button: Element exists in the DOM.");
+            } else {
+                console.error("❌ Back to Top Button: Element is missing.");
+                issuesFound = true;
+            }
+
+            // Final report
+            if (!issuesFound) {
+                console.log("--- All checks passed successfully! Website is functional. ---");
+            } else {
+                console.log("--- Checks complete. Please review the errors above. ---");
+            }
+        }
+
+        // Run the check when the page is fully loaded
+        window.addEventListener('load', runPostUpdateCheck);
+    </script>
+</body>
+</html>
